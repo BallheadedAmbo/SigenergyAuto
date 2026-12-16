@@ -69,7 +69,7 @@ Download **`SigenergyAuto-debug.apk`** from the [latest release](https://github.
 
 The app must be installed in a way Android Auto accepts. On supported phones, a normal sideload may need to be made to look like a Play-installed app.
 
-A useful companion is [UnknownAuto](https://github.com/GitMag/UnknownAuto), which can install sideloaded Android Auto apps through the system package installer when the phone requires the Play mark.
+For Android Auto, the APK should normally be installed through an app installer such as [UnknownAuto](https://github.com/GitMag/UnknownAuto) or **King Installer**, with **root** or **Shizuku** access where required. This marks the install with the Google Play installer identity that Android Auto checks for, allowing Car App Library apps to appear in the car instead of being hidden as ordinary sideloads.
 
 ### First setup
 
