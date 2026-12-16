@@ -1,6 +1,6 @@
 # Sigenergy Auto
 
-[![Download APK](https://img.shields.io/github/v/release/YOUR_GITHUB_USERNAME/SigenergyAuto?label=download%20APK&logo=android&color=success)](https://github.com/YOUR_GITHUB_USERNAME/SigenergyAuto/releases/latest)
+[![Download APK](https://img.shields.io/github/v/release/Jemouten/SigenergyAuto?label=download%20APK&logo=android&color=success)](https://github.com/Jemouten/SigenergyAuto/releases/latest)
 [![Build with Gradle](https://img.shields.io/badge/build-Gradle-4285F4?logo=gradle&logoColor=white)](#building)
 
 An unofficial Android Auto dashboard for live SigenCloud solar, battery, house-load and grid telemetry.
@@ -65,7 +65,7 @@ Smart Load control is intentionally not added to the driving screen.
 
 ## Install the APK
 
-Download **`SigenergyAuto-debug.apk`** from the [latest release](https://github.com/YOUR_GITHUB_USERNAME/SigenergyAuto/releases/latest), or use the APK included in this repository.
+Download **`SigenergyAuto-debug.apk`** from the [latest release](https://github.com/Jemouten/SigenergyAuto/releases/latest), or use the APK included in this repository.
 
 The app must be installed in a way Android Auto accepts. On supported phones, a normal sideload may need to be made to look like a Play-installed app.
 
