@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+captures/
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
+
+# Signing and local secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Kotlin / Java
+*.class
+
+# OS
+Thumbs.db
+Desktop.ini
